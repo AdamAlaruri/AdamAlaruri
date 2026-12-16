@@ -8,8 +8,8 @@ I work at the intersection of machine learning and computational chemistry.
 
 <h5>TOOLS</h5>
 
-<img src="https://cdn.simpleicons.org/python/3776AB" height="28" alt="Python" title="Python" />&nbsp;&nbsp;&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/r/276DC3" height="28" alt="R" title="R" />&nbsp;&nbsp;&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/sqlite/0F80CC" height="28" alt="SQL" title="SQL" />
+<img src="https://skillicons.dev/icons?i=py,r,sqlite,sklearn,pytorch,tensorflow" width="100%" alt="Python, R, SQL, scikit-learn, PyTorch, TensorFlow" />
+
+<code>NumPy</code>&nbsp; <code>pandas</code>&nbsp; <code>Keras</code>&nbsp; <code>Matplotlib</code>
 
 </div>
