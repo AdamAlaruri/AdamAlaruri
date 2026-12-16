@@ -2,6 +2,6 @@
 
 <h1>Adam Alaruri</h1>
 
-I build tools for the parts of research and school that should be easier.
+I work at the intersection of machine learning and computational chemistry.
 
 </div>
