@@ -4,27 +4,18 @@
 
 ---
 
-<h1 align="center">Adam Alaruri</h1>
-<p align="center">Seattle, Washington</p>
+<h1>Adam Alaruri</h1>
+
+Seattle, Washington
 
 </div>
 
-Backend engineer building Python/Go tools for services, infrastructure, and developer workflows.
+I build tools for the parts of research and school that should be easier.
 
-I like systems that stay boring in production: explicit APIs, small moving parts, tests, CI, and clear docs.
+### Projects
 
-Current direction:
+**[Lattice](https://github.com/AdamAlaruri/Lattice)** &nbsp;`Python`<br>
+A command-line research memory for Claude Code. It tracks the papers you've read, what each one claims, where they disagree, and which questions are still open.
 
-- dependency injection and backend architecture;
-- Kubernetes autoscaling and observability;
-- practical OSS utilities with narrow scope and maintained releases.
-
-<br>
-
-<div align="center">
-
-<h5>TOOLKIT</h5>
-
-<img src="https://skillicons.dev/icons?i=py,cpp,linux,bash,git,github,vscode" alt="Python, C++, Linux, Bash, Git, GitHub, VS Code" />
-
-</div>
+**[Schoology Overhaul](https://github.com/AdamAlaruri/Schoology-Overhaul)** &nbsp;`CSS`<br>
+A visual and functional redesign of Schoology, with cleaner navigation, customizable dashboards, and better assignment management.
