@@ -4,8 +4,8 @@
 
 ---
 
-<h3>Adam Alaruri</h3>
-<p>Seattle, Washington</p>
+<h1 align="center">Adam Alaruri</h1>
+<p align="center">Seattle, Washington</p>
 
 </div>
 
