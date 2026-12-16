@@ -10,6 +10,8 @@ I work at the intersection of machine learning and computational chemistry.
 
 <img src="https://skillicons.dev/icons?i=py,r,sqlite" height="48" alt="Python, R, SQL" />
 
+<sub>Python&nbsp; · &nbsp;R&nbsp; · &nbsp;SQL</sub>
+
 <br>
 
 <h5>MACHINE LEARNING</h5>
@@ -22,6 +24,10 @@ I work at the intersection of machine learning and computational chemistry.
 
 <h5>DATA & VISUALIZATION</h5>
 
-NumPy&nbsp; · &nbsp;pandas&nbsp; · &nbsp;Matplotlib
+<img src="./icons/numpy.svg" height="48" alt="NumPy" />
+<img src="./icons/pandas.svg" height="48" alt="pandas" />
+<img src="./icons/matplotlib.svg" height="48" alt="Matplotlib" />
+
+<sub>NumPy&nbsp; · &nbsp;pandas&nbsp; · &nbsp;Matplotlib</sub>
 
 </div>
