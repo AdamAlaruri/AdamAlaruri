@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./caffeine.svg" width="280" alt="Caffeine molecule" />
+</p>
+
 # Adam Alaruri
 
 I build tools for the parts of research and school that should be easier.
