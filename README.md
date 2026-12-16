@@ -8,6 +8,6 @@ I work at the intersection of machine learning and computational chemistry.
 
 <h5>TOOLS</h5>
 
-<code>Python</code>&nbsp; <code>R</code>&nbsp; <code>SQL</code>&nbsp; <code>JavaScript</code>&nbsp; <code>CSS</code>
+<img src="https://skillicons.dev/icons?i=py,r,sqlite,js,css" alt="Python, R, SQL, JavaScript, CSS" />
 
 </div>
