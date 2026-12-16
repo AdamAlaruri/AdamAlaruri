@@ -30,4 +30,20 @@ I work at the intersection of machine learning and computational chemistry.
 
 <sub>NumPy&nbsp; · &nbsp;pandas&nbsp; · &nbsp;Matplotlib</sub>
 
+<br>
+
+<h5>TOOLS</h5>
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,figma" height="48" alt="Git, GitHub, VS Code, Figma" />
+
+<sub>Git&nbsp; · &nbsp;GitHub&nbsp; · &nbsp;VS Code&nbsp; · &nbsp;Figma</sub>
+
+<br>
+
+<h5>DATABASES & BACKEND</h5>
+
+<img src="https://skillicons.dev/icons?i=supabase,firebase,mongodb" height="48" alt="Supabase, Firebase, MongoDB" />
+
+<sub>Supabase&nbsp; · &nbsp;Firebase&nbsp; · &nbsp;MongoDB</sub>
+
 </div>
