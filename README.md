@@ -4,13 +4,13 @@
 
 I work at the intersection of machine learning and computational chemistry.
 
-<br><br>
+<br>
 
 <h5>LANGUAGES</h5>
 
 <img src="https://skillicons.dev/icons?i=py,r,sqlite" height="48" alt="Python, R, SQL" />
 
-<br><br>
+<br>
 
 <h5>MACHINE LEARNING</h5>
 
@@ -18,7 +18,7 @@ I work at the intersection of machine learning and computational chemistry.
 
 <sub>PyTorch&nbsp; · &nbsp;TensorFlow&nbsp; · &nbsp;scikit-learn&nbsp; · &nbsp;Keras</sub>
 
-<br><br>
+<br>
 
 <h5>DATA & VISUALIZATION</h5>
 
