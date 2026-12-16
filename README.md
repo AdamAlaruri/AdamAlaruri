@@ -1,11 +1,10 @@
 <div align="center">
 
-<img src="./ascii-caffeine.svg" width="620" alt="Caffeine molecule in 3D, rendered in ASCII" />
+<img src="./ascii-caffeine.svg" width="280" alt="Caffeine molecule in 3D, rendered in ASCII" />
 
 ---
 
-# Adam Alaruri
-
+Adam Alaruri<br>
 Seattle, Washington
 
 ## Toolkit
